@@ -47,6 +47,9 @@ var/
 # PyCharm
 .idea/
 
+# Fichiers .bat 
+*.bat
+
 # ---- Données lourdes (exemple à adapter) ----
 *.mkv
 *.mp4
